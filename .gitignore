@@ -1,0 +1,14 @@
+
+# Large NHANES datasets
+PAXRAW_C.xpt
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.env/
